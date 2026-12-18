@@ -1,0 +1,10 @@
+@font-face {
+  font-family: Bitcount grid double;
+  src: url("../src/assets/fonts/BitcountGridDouble-VariableFont.ttf");
+}
+
+@import "tailwindcss";
+
+@theme{
+  --font-grid:Bitcount grid double,"sans-serif";
+}
